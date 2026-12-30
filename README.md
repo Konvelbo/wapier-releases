@@ -81,14 +81,11 @@ Installez directement la dernière version officielle de **Wapier** sur votre sm
       <sub>Transformez vos PDF en séances d'écoute vocale avec texte synchronisé pour réviser partout.</sub>
     </td>
     <td align="center" width="33%">
+      <img src="docs/screenshots/06-notifications.png" alt="Notifications de nouvelles versions GitHub et mises à jour OTA" width="230" />
       <br />
-      <h3>Mises à jour intégrées</h3>
-      <p>
-        <sub>
-          <strong>EAS Update (OTA)</strong> : correctifs et améliorations appliqués directement sans réinstaller.<br /><br />
-          <strong>Alertes GitHub Releases</strong> : soyez notifié dans l'application dès qu'un nouvel APK sort (historique plafonné à 7 notifications, toutes supprimables).
-        </sub>
-      </p>
+      <strong>Mises à jour & Notifications</strong>
+      <br />
+      <sub>Alertes GitHub Releases intégrées (7 max, supprimables) et mises à jour automatiques EAS OTA.</sub>
     </td>
   </tr>
 </table>
