@@ -23,17 +23,17 @@
 Installez directement la dernière version officielle de **Wapier** sur votre smartphone Android :
 
 <p align="center">
-  <a href="https://github.com/Konvelbo/wapier-releases/releases/latest/download/wapier-v1.0.0.apk">
-    <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20Wapier%20v1.0.0%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Télécharger Wapier APK" />
+  <a href="https://github.com/Konvelbo/wapier-releases/releases/latest/download/wapier-v1.0.1.apk">
+    <img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20Wapier%20v1.0.1%20(.apk)-10B981?style=for-the-badge&logo=android&logoColor=white" alt="Télécharger Wapier APK" />
   </a>
 </p>
 
-- **Lien direct APK (dernière version)** : [`wapier-v1.0.0.apk`](https://github.com/Konvelbo/wapier-releases/releases/latest/download/wapier-v1.0.0.apk)
+- **Lien direct APK (dernière version)** : [`wapier-v1.0.1.apk`](https://github.com/Konvelbo/wapier-releases/releases/latest/download/wapier-v1.0.1.apk)
 - **Page des versions & notes de mise à jour** : [GitHub Releases — Konvelbo/wapier-releases](https://github.com/Konvelbo/wapier-releases/releases/latest)
 
 ### Installation en 3 étapes sur Android
 
-1. **Téléchargez** le fichier `wapier-v1.0.0.apk` en touchant le bouton vert ci-dessus.
+1. **Téléchargez** le fichier `wapier-v1.0.1.apk` en touchant le bouton vert ci-dessus.
 2. **Ouvrez le fichier téléchargé** dans votre navigateur ou gestionnaire de fichiers (si Android vous le demande, activez *« Autoriser les applications de cette source »*).
 3. **Installez et lancez Wapier** : connectez-vous avec Google ou par e-mail, puis profitez des mises à jour automatiques (OTA & alertes intégrées).
 
@@ -74,11 +74,11 @@ Installez directement la dernière version officielle de **Wapier** sur votre sm
       <sub>Formules clés lisibles, méthodes rapides et pièges d'examen extraits de vos cours.</sub>
     </td>
     <td align="center" width="33%">
-      <img src="docs/screenshots/05-studio-audio.png" alt="Studio Audio multilingue" width="230" />
+      <img src="docs/screenshots/05-studio-audio.png" alt="Studio Audio avec voix neuronales réalistes Vivienne et Rémy" width="230" />
       <br />
-      <strong>Studio Audio (7 langues)</strong>
+      <strong>Studio Audio Neural (7 langues)</strong>
       <br />
-      <sub>Transformez vos PDF en séances d'écoute vocale avec texte synchronisé pour réviser partout.</sub>
+      <sub>Voix studio IA ultra-réalistes (Vivienne, Rémy + 7 langues), préchargement fluide et texte synchronisé.</sub>
     </td>
     <td align="center" width="33%">
       <img src="docs/screenshots/06-notifications.png" alt="Notifications de nouvelles versions GitHub et mises à jour OTA" width="230" />
@@ -100,7 +100,7 @@ Installez directement la dernière version officielle de **Wapier** sur votre sm
   - Choisissez votre niveau (*Facile*, *Moyen*, *Examen*) et votre rythme (*Mode Libre* ou *Programme d'examen* étalé jusqu'au jour J avec rappels quotidiens).
   - Entraînez-vous question par question (de 15 à 30 exercices par séance), envoyez la photo de votre feuille manuscrite en maths/physique pour une correction étape par étape, et révisez avec l'onglet **Tips & Formules**.
   - Exportez vos fiches d'exercices et corrigés en PDF imprimable.
-- **Studio Audio Multilingue** : écoutez vos cours PDF en mode audio avec défilement synchronisé et traduction vocale en 7 langues.
+- **Studio Audio Multilingue Neural** : écoutez vos cours PDF avec des **voix studio IA réalistes** (choix Féminine/Masculine — *Vivienne* & *Rémy* en français, *Ava* & *Brian* en anglais, et 14 voix sur 7 langues), préchargement fluide, vraie pause/reprise et repli hors-ligne automatique.
 - **Double stockage flexible** : gardez vos documents sur le cloud (**Cloudflare D1**) seul pour préserver votre espace, ou activez la copie simultanée dans un dossier de votre téléphone pour un accès hors-ligne.
 - **Thème Clair & Sombre + Bilingue FR/EN** : interface fluide, transitions soignées et bascule instantanée dans les réglages.
 
@@ -110,6 +110,7 @@ Installez directement la dernière version officielle de **Wapier** sur votre sm
 
 | Version | Date | Nouveautés principales | Téléchargement |
 | :--- | :--- | :--- | :--- |
+| **v1.0.1** | Décembre 2026 | **Voix studio IA ultra-réalistes** dans la partie Écoute (Microsoft Edge Neural TTS — *Vivienne* & *Rémy* en français + 14 voix sur 7 langues), sélecteur de voix intégré, lecteur natif `expo-audio` avec préchargement, vraie pause/reprise Android et repli hors-ligne intelligent. | [Télécharger l'APK](https://github.com/Konvelbo/wapier-releases/releases/tag/v1.0.1) |
 | **v1.0.0** | Décembre 2026 | Version de production initiale : Tri IA WhatsApp en direct, Révision IA 3 étapes + Tips + Correction photo, Studio Audio 7 langues, Double stockage Cloud/Téléphone, Notifications GitHub (max 7 supprimables) & EAS Update OTA. | [Télécharger l'APK](https://github.com/Konvelbo/wapier-releases/releases/tag/v1.0.0) |
 
 ---
